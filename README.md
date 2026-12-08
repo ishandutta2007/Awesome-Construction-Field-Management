@@ -67,6 +67,7 @@ Key jobsite operational pillars include:
 | **[Assignar](https://www.assignar.com/)** | **~$25M+** Est. Valuation / **~$5.3M** Annual Rev *(Private / Tiger Global)* | Heavy civil and self-perform workforce scheduling, crew dispatching, equipment allocation, asset maintenance, and field compliance. | Starts at **~$400–$500/month** *(approx. $4,800–$6,000/year base tier + onboarding setup fee)* | **No free-forever plan** *(0-day self-serve trial; interactive sandbox test drive and live demo available on request)*. |
 | **[eSUB](https://www.esub.com/)** | **~$20M+** Est. Valuation / **~$5.3M** Annual Rev *(Private / Revolution)* | Cloud construction management built exclusively for trade subcontractors: field daily logs, labor tracking, change orders, and pay apps. | Starts at **~$49/user/month** *(base subcontractor tier, billed annually)* | **No free-forever plan** *(0-day self-serve trial; personalized guided live demo and pilot trial upon sales request)*. |
 | **[SiteMax](https://www.sitemaxsystems.com/)** | **~$7.5M CAD** Valuation Cap / **~$5.0M** Annual Rev *(Private / CSE)* | Field-first site management: digital safety forms, quality control checklists, daily progress reports, timekeeping, and subcontractor tracking. | Starts at **$25/user/month** *(Starter tier, billed monthly; $20/user/month billed annually)* | **14-day free trial** with full feature access; free Collaborator tier for view-only subs and external partners. |
+| **[DaySteer](https://daysteer.app/)** *(UrbanoTech Labs)* | Founder-operated; valuation and revenue not publicly disclosed. | Crew scheduling and field-work coordination for service businesses: daily job assignments, instructions, checklists, notes, job photos, saved progress, and PDF/CSV daily reports. Browser-based employee access on phones, tablets, and computers. Payroll and invoicing remain in existing tools. | **$99/month for up to 15 active users**, including owners/managers, or **$990/year**; no separate per-crew charge. | Fictional interactive sample without an account or card. Eligible new businesses receive one **14-day subscription trial requiring a card**; the selected plan bills afterward unless canceled. Advanced feature activation varies by business. |
 
 ---
 
@@ -113,7 +114,7 @@ Key jobsite operational pillars include:
 - **Open-Source**: [ODK Collect](https://github.com/getodk/collect), [KoBoToolbox](https://github.com/kobotoolbox/kobocat)
 
 ### ⏱️ 4. Crew Scheduling, Time Tracking & Labor Dispatch
-- **SaaS**: [BusyBusy](https://www.busybusy.com/), [Assignar](https://www.assignar.com/), [Raken](https://www.rakenapp.com/)
+- **SaaS**: [BusyBusy](https://www.busybusy.com/), [Assignar](https://www.assignar.com/), [Raken](https://www.rakenapp.com/), [DaySteer](https://daysteer.app/) *(crew scheduling and job details; not payroll or live GPS tracking)*
 - **Open-Source**: [Odoo Field Service](https://github.com/odoo/odoo), [OCA Field Service](https://github.com/OCA/field-service), [FlexDesk](https://github.com/Paulo-BatistaFerraz/flexdesk), [FieldOpt](https://github.com/zblauser/fieldopt)
 
 ### 🔨 5. Subcontractor & Specialty Trade Management
