@@ -103,6 +103,7 @@ Key jobsite operational pillars include:
 ### 📋 1. Daily Reports & Site Diaries
 - **SaaS**: [Raken](https://www.rakenapp.com/), [Fieldwire](https://www.fieldwire.com/), [Procore](https://www.procore.com/), [SiteMax](https://www.sitemaxsystems.com/)
 - **Open-Source**: [SiteWise](https://github.com/Site-Wise/app), [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)
+- **Photo capture utility**: [CamPaste](https://campaste.app/en/) – Paste phone photos into a daily report on a computer. Requires internet and an editor that accepts clipboard images. Independent developer. Free for 5 photos per device per day, then optional **US$19 one-time** for unlimited photos on up to 3 computers.
 
 ### 📐 2. Plan Viewing, Markups & BIM Coordination
 - **SaaS**: [Autodesk Build](https://www.autodesk.com/products/autodesk-build/), [Fieldwire](https://www.fieldwire.com/), [Procore](https://www.procore.com/)
